@@ -1,20 +1,17 @@
 # **FAQ** Section
 Most asked Questions yet some are the most annoying and dumbest..
 
-**Q**: What's with the lockless and ordinary thingy..??<br>
-**A**: Lockless offers a bit of boost and an underclock to 95mhz..it also has HTC perks disabled like perflock, adaptive and pnpmanger..the ordinary however is the opposite, and has no underclock..so use/choose what suits you best..
-
 **Q**: OMG my phone settings do not stick with Synapse..??<br>
 **A**: On first launch of app do **READ and UNDERSTAND** the preface message...
 
 **Q**: Why can't you put some of this and that..??<br>
 **A**: Simplicity..close to stock function as much as possible..i will only add features i feel that i like adding and find beneficial..
 
-**Q**: Why no OC so lame!!!...<br>
+**Q**: Why no high OC so lame!!!...<br>
 **A**: Read above..yet this still can be considered to perform better than Stock and yet its fully loaded when it has too be demanded with features..Try it you won't die for sure..
 
-**Q**: OMG toolchain is 4.9.0...ewwwwwww..yuck so lame!!<br>
-**A**: GCC 4.9.0 is the stable release 4.9.1 is a pre-release and is under development..
+**Q**: OMG toolchain is 4.9.x...ewwwwwww..yuck so lame!!<br>
+**A**: GCC 4.9.x is the stable release 4.9.x is a pre-release and is under development..
 
 **Q**: OMG this is great!!!..When are we gonna get the next update..??<br>
 **A**: Next question please....I hate questions that begin with WHEN.....
@@ -29,16 +26,16 @@ Most asked Questions yet some are the most annoying and dumbest..
 **A**: We do have a heapful of RAM and i am striving to squeeze a bit more out..ZRAM adds up a bit overhead to the whole system resulting to an additional battery cost due to the CPU cycles used on compressing and decompressing..
 
 **Q**: Why Games laggggggggg???<br>
-**A**: Some games are not optimized to run on Adreno some Titles from GLU have issues scaling to the highest GPU Clock(to mention is Robocop) unlike GameLoft Games which do not have issues..to check whether GPU is scaling you can go to this path via root explorer [B]/sys/devices/platform/kgsl.3d.0/gpu_time_in_state[/B]..this file displays how much time the gpu spent in the corresponding clocks..(lowest is 192 and highest is 450) if values for the highest GPU clock is not 0 then it means it stayed on that frequency for that long..
+**A**: Some games are not optimized to run on Adreno some Titles from GLU have issues scaling to the highest GPU Clock(to mention is Robocop) unlike GameLoft Games which do not have issues..to check whether GPU is scaling you can go to this path via root explorer [B]/sys/devices/platform/kgsl.3d.0/gpu_time_in_state[/B]..this file displays how much time the gpu spent in the corresponding clocks..(lowest is 200 and highest is 450) if values for the highest GPU clock is not 0 then it means it stayed on that frequency for that long..
 
 **Q**: OMG!! Sweep2wake!! does this drain my battery??<br>
-**A**: its a battery hogger..it will add up another 2-3% drain since it keeps the screen IRQ awake..there are other apps/mods that can substitute the waking action..as i have mentioned and want to elaborate more stuff does not guarantee its good there's always a kick back to the nuts..more features you want the more things get complicated the more codes mess up and it adds up to a bit of battery overhead..you can monitor the wake activity via BBS since i added a wakelock flag for all wake options..wakelock flag is "touchpanel_wake"..
+**A**: its a battery hogger..it will add up another 2-3% drain since it keeps the screen IRQ awake..there are other apps/mods that can substitute the waking action..as i have mentioned and want to elaborate more stuff does not guarantee its good, there's always a kick back to the nuts..more features you want the more things get complicated the more codes mess up and it adds up to a bit of battery overhead..you can monitor the wake activity via BBS since i added a wakelock flag for all wake options..wakelock flag is "touchpanel_wake"..
 
 **Q**: What the hell is "suspend_backoff" doing on the top of my wakelock list??<br>
 **A**: its the wakelock result of enabling any wake options, it shows the number of times the phone did not enter sleep because of an external activity or app in the background doing something to prevent phone from suspending..
 
-**Q**: OMG we have Sense6 MLG!!!..How do i use it..??<br>
-**A**: in order to use MLG you have to install Xposed modules and use Mikanoshi's module for the gesture wake options..
+**Q**: Why no MLG??<br>
+**A**: MLG was never a native feature to the M7 to begin with..
 
 **Q**: What setting do you use for Hotplug??<br>
 **A**: Depends on what you want your phone or how would you like it to perform..actually you cant mix battery and performance on one serving it still needs user-defined settings so will share how the hotplug options work..
@@ -53,4 +50,4 @@ Most asked Questions yet some are the most annoying and dumbest..
 * **Minimum number of cores to Hotplug** - Should stay always to one, unless you want to waste battery..(preferred = 1)
 
 
-[back to home](https://github.com/zeroblade1984/htc_msm8960_kernel/wiki)
+[back to home](https://github.com/zeroblade1984/HTC-One-M7/wiki)
