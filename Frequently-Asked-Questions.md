@@ -49,6 +49,9 @@ Most asked Questions yet some are the most annoying and dumbest..
 * **Maximum number of cores to Hotplug** - Should be easier for you to decide on how much you would use..(preferred = 4 for full potential and 3 or less to save more juice)
 * **Minimum number of cores to Hotplug** - Should stay always to one, unless you want to waste battery..(preferred = 1)
 
+**Q**: Can you explain the Voltage control..??<br>
+**A**: I have implemented the same approach @Stratosk did on Mako, he basically grouped the frequency table into 2 categories Higher and Lower frequencies, this way we can allow lower clocks to be undervolted a bit more than the higher clocks which requires a tad of voltage to be stable(specially when Overclocked), also by default there is a voltage boost of 25mV which Qualcomm implemented to stabilize and prevent Cache errors which can lead to instability or other issues. Normally all you know/see is just the plain Voltage table, but in reality what we have under the hood is **final_voltage = voltage_from_acpu_table + 25mV** at quite some time the extra voltage boost is not shown clearly..voltage boost applies to Chips that are binned good/higher..the **SLOW** binned chips do not use voltage boost thus because they already use a higher voltage table compared to the higher binned chips.
+
 
 ***
 For your guide on what settings do I use for Hotplug you can refer here:
