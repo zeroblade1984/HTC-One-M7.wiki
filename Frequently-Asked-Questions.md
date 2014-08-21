@@ -62,7 +62,7 @@ For your guide on what settings do I use for Hotplug you can refer here:
 - Maximum number of cores to Hotplug: 4(could be less if you want)
 - Minimum number of cores to Hotplug: 1(the least)
 - Suspend Frequency: set to lowest(no issues when playing audio, though you might be different so set this accordingly to your case)
-- I/O is busy: OFF
+- I/O is busy: OFF<br>
 
 
 [back to home](https://github.com/zeroblade1984/HTC-One-M7/wiki)
