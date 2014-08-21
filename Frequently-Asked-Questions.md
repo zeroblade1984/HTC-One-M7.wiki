@@ -50,4 +50,19 @@ Most asked Questions yet some are the most annoying and dumbest..
 * **Minimum number of cores to Hotplug** - Should stay always to one, unless you want to waste battery..(preferred = 1)
 
 
+***
+For your guide on what settings do I use for Hotplug you can refer here:
+- Number of CPU's boosted: 1
+- Boost period before CPU(N) goes offline: 500 ms
+- Boost period for CPU(N): 1500-2000 ms
+- Sampling history size: 10
+- Sampling Update rate: 120 ms(for responsiveness for more savings set it higher)
+- Offline Load: 0%
+- Fast lane load: 100%(or above)
+- Maximum number of cores to Hotplug: 4(could be less if you want)
+- Minimum number of cores to Hotplug: 1(the least)
+- Suspend Frequency: set to lowest(no issues when playing audio, though you might be different so set this accordingly to your case)
+- I/O is busy: OFF
+
+
 [back to home](https://github.com/zeroblade1984/HTC-One-M7/wiki)
