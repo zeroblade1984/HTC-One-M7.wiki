@@ -8,7 +8,8 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download link: [:package:](http://d-h.st/FOO)<br>
 Alternate Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LVVIWks5TnNweTQ)<br>
 
-* Reset Kernel for 4.4.3:<br>
+* Reset Kernel for **4.4.3**:
+
 Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmMUNza3c)
 
 ***
