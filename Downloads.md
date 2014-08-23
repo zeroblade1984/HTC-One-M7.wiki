@@ -5,15 +5,25 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 ## RESET kernel
 * **Mandatory** to install this first before trying out any of my builds.
 
-download: [:package:](http://d-h.st/FOO)<br>
-Alternate(Google Drive): [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmMUNza3c)
+Download link: [:package:](http://d-h.st/FOO)<br>
+Alternate Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LVVIWks5TnNweTQ)<br>
+
+Reset Kernel for 4.4.3:<br>
+Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmMUNza3c)
 
 ***
+## 8-23-2014
+* Pilot release for M7-4.4.3
+* Anykernel format..
+
+link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5RzVTRzRSTWZGb3M)<br>
+
 ## 8-21-2014
 * Pilot release for M7..
 * Anykernel Installer format..
 
 link: [:package:](http://d-h.st/QH1)<br>
+Alternate link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5dGMzbTZTNjkwazA)<br>
 
 
 
