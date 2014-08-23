@@ -6,6 +6,7 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 * **Mandatory** to install this first before trying out any of my builds.
 
 download: [:package:](http://d-h.st/FOO)
+Alternate: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LVVIWks5TnNweTQ/edit)
 
 ***
 ## 8-21-2014
