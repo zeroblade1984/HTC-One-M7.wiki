@@ -15,6 +15,8 @@ Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmM
 ***
 ## 8-27-2014
 * Added wake gestures..
+* A few kernel patches..
+* Added back 1.9Ghz to PVS0..
 * Anykernel format..
 
 link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5bVJ2V1BDcjVPNE0)<br>
