@@ -13,6 +13,12 @@ Alternate Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO
 Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmMUNza3c)
 
 ***
+## 8-27-2014
+* Added wake gestures..
+* Anykernel format..
+
+link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5bVJ2V1BDcjVPNE0)<br>
+
 ## 8-23-2014
 * Pilot release for M7-4.4.3
 * Anykernel format..
