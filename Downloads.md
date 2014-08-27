@@ -19,7 +19,8 @@ Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmM
 * Added back 1.9Ghz to PVS0..
 * Anykernel format..
 
-link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5bVJ2V1BDcjVPNE0)<br>
+link for 4.4.2 Sense 6: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5ejdBTDg4eDVmUUk)<br>
+link for 4.4.3 Sense 6: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5bVJ2V1BDcjVPNE0)<br>
 
 ## 8-23-2014
 * Pilot release for M7-4.4.3
