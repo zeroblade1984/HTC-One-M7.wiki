@@ -42,7 +42,7 @@ Most asked Questions yet some are the most annoying and dumbest..
 
 **Q**: Now what the heck is Entropy??<br>
 **A**: Entropy is a pool of random numbers that applications have access as a part of its resources..it was noted By Google/Android Devs some time ago that Entropy pool starts to sink at quite some time after ICS was launched and up to date there are still debates about this..an innovation introduced in my kernel is an automated Entropy generator so that everything loads up smoothly, fast and off course the Entropy pool does not run empty..<br>
-![Entropy]([IMG]http://i58.tinypic.com/raxpvq.png[/IMG])
+![Entropy](http://i58.tinypic.com/raxpvq.png)
 
 **Q**: What setting do you use for Hotplug??<br>
 **A**: Depends on what you want your phone or how would you like it to perform..actually you cant mix battery and performance on one serving it still needs user-defined settings so will share how the hotplug options work..
