@@ -41,7 +41,7 @@ Most asked Questions yet some are the most annoying and dumbest..
 **A**: MLG was never a native feature to the M7 to begin with..
 
 **Q**: Now what the heck is Entropy??<br>
-**A**: Entropy is a pool of random numbers that applications have access as a part of its resources..it was noted By Google/Android Devs some time ago that Entropy pool starts to sink at quite some time after ICS was launched and up to date there are still debates about this..an innovation introduced in my kernel is an automated Entropy generator so that everything loads up smoothly, fast and off course the Entropy pool does not run empty..<br>
+**A**: Entropy is a pool of random numbers that applications have access as a part of its resources..it was noted By Google/Android Devs some time ago that Entropy pool starts to sink at quite some time after ICS was launched and up to date there are still debates about this..an innovation introduced in my kernel is an automated Entropy generator so that everything loads up smoothly, fast and off course the Entropy pool does not run empty..this does not have any side-effect or whatsoever as seeding is done automatically with kernel triggers(Credits to a great Mentor of mine)<br>
 ![Entropy](http://i58.tinypic.com/raxpvq.png)
 
 **Q**: What setting do you use for Hotplug??<br>
