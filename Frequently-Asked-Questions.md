@@ -1,6 +1,9 @@
 # **FAQ** Section
 Most asked Questions yet some are the most annoying and dumbest..
 
+**Q**: Why do we freakin need the reset kernel..??<br>
+**A**: All the configurations and necessary scripts to run Synapse are preloaded there..you can dirty flash the kernel though it wont be guaranteed whether Synapse will work on boot..
+
 **Q**: OMG my phone settings do not stick with Synapse..??<br>
 **A**: On first launch of app do **READ and UNDERSTAND** the preface message...
 
