@@ -40,6 +40,10 @@ Most asked Questions yet some are the most annoying and dumbest..
 **Q**: Why no MLG??<br>
 **A**: MLG was never a native feature to the M7 to begin with..
 
+**Q**: Now what the heck is Entropy??<br>
+**A**: Entropy is a pool of random numbers that applications have access as a part of its resources..it was noted By Google/Android Devs some time ago that Entropy pool starts to sink at quite some time after ICS was launched and up to date there are still debates about this..an innovation introduced in my kernel is an automated Entropy generator so that everything loads up smoothly, fast and off course the Entropy pool does not run empty..<br>
+![Entropy]([IMG]http://i58.tinypic.com/raxpvq.png[/IMG])
+
 **Q**: What setting do you use for Hotplug??<br>
 **A**: Depends on what you want your phone or how would you like it to perform..actually you cant mix battery and performance on one serving it still needs user-defined settings so will share how the hotplug options work..
 * **Number of CPU's boosted** - Allows you to use the input boost function built within the kernel and at the same time is supported also by HTC's Ondemand, preferably if you want your phone to be slick and responsive use at least 2 cores..else if you deem to have the best battery life just use 1..note that upon our observation choosing one CPU frequently keeps at least 3 cores online for a short period rather than choosing 2 though at quite some time the extra 2 will be offline and things are not that smooth..preferrably 2 is ideal as the 2nd core will just stay idle and just makes sure things are smooth also this keeps the 1st core to use lower clocks rather ramp it up quickly..(preferred = 2)
