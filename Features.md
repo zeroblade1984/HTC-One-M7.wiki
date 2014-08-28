@@ -3,7 +3,7 @@ The kernel is based on stock HTC Source which has a few modifications and additi
 
 * No long Intro's that will make you asleep..
 * Simple and no fancy stuff..more does not guarantee it's better..
-* Built with my OWN toolchain based on **stable** release of GCC 4.9.x(no fancy heavy beta features..strictly follows Google's standards for toolchain build)
+* Built with my OWN toolchain based on **stable** release of GCC 4.9.x (no fancy heavy beta features..strictly follows Google's standards for toolchain build)
 * More RAM..
 * GPU by default is maxed at 450mhz..
 * A finer User voltage control(thanks to **Stratosk**)..
