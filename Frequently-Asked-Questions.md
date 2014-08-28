@@ -44,6 +44,9 @@ Most asked Questions yet some are the most annoying and dumbest..
 **A**: Entropy is a pool of random numbers that applications have access as a part of its resources..it was noted By Google/Android Devs some time ago that Entropy pool starts to sink at quite some time after ICS was launched and up to date there are still debates about this..an innovation introduced in my kernel is an automated Entropy generator so that everything loads up smoothly, fast and off course the Entropy pool does not run empty..this does not have any side-effect or whatsoever as seeding is done automatically with kernel triggers(Credits to a great Mentor of mine)<br>
 ![Entropy](http://i58.tinypic.com/raxpvq.png)
 
+**Q**: Why no extra CPU Governors??<br>
+**A**: Ondemand has been tweaked to suffice to all your needs..I will not put any other governors that are just derivatives from the existing ones..also I added back in Interactive(From Google) so you have quite a handful IMHO..Conservative was also overhauled to be a bit conscious with heavy loads albeit still being one of the best when it comes to being a powersaving Governor..
+
 **Q**: What setting do you use for Hotplug??<br>
 **A**: Depends on what you want your phone or how would you like it to perform..actually you cant mix battery and performance on one serving it still needs user-defined settings so will share how the hotplug options work..
 * **Number of CPU's boosted** - Allows you to use the input boost function built within the kernel and at the same time is supported also by HTC's Ondemand, preferably if you want your phone to be slick and responsive use at least 2 cores..else if you deem to have the best battery life just use 1..note that upon our observation choosing one CPU frequently keeps at least 3 cores online for a short period rather than choosing 2 though at quite some time the extra 2 will be offline and things are not that smooth..preferrably 2 is ideal as the 2nd core will just stay idle and just makes sure things are smooth also this keeps the 1st core to use lower clocks rather ramp it up quickly..(preferred = 2)
@@ -58,7 +61,6 @@ Most asked Questions yet some are the most annoying and dumbest..
 
 **Q**: Can you explain the Voltage control..??<br>
 **A**: I have implemented the same approach @Stratosk did on Mako, he basically grouped the frequency table into 2 categories Higher and Lower frequencies, this way we can allow lower clocks to be undervolted a bit more than the higher clocks which requires a tad of voltage to be stable(specially when Overclocked), also by default there is a voltage boost of 25mV which Qualcomm implemented to stabilize and prevent Cache errors which can lead to instability or other issues. Normally all you know/see is just the plain Voltage table, but in reality what we have under the hood is **final_voltage = voltage_from_acpu_table + 25mV** at quite some time the extra voltage boost is not shown clearly..voltage boost applies to Chips that are binned good/higher..the **SLOW** binned chips do not use voltage boost thus because they already use a higher voltage table compared to the higher binned chips.
-
 
 ***
 For your guide on what settings do I use for Hotplug you can refer here:
