@@ -9,8 +9,8 @@ The kernel is based on stock HTC Source which has a few modifications and additi
 * A finer User voltage control(thanks to **Stratosk**)..
 * Unsecure kernel image..
 * Custom Hotplug algorithm with multi-core efficiency..
-* Sweep to wake/sleep**(SOON WIP)**..
-* Double tap to wake**(SOON WIP)**..
+* Sweep to wake/sleep..
+* Double tap to wake..
 * Many more yet so hard to remember them all to mention here.. :+1: 
 
 
