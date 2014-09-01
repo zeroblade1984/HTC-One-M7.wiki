@@ -5,10 +5,10 @@ Most asked Questions yet some are the most annoying and dumbest..
 **A**: All the configurations and necessary scripts to run Synapse are preloaded there..you can dirty flash the kernel though it wont be guaranteed whether Synapse will work on boot..
 
 **Q**: Why is my phone getting Random reboots using your freakin wannabe kernel..??<br>
-**A**: You might want to look into 3 things that might get you in trouble..
-1. Unstable undervolting..you might have been trying too hard to achieve the same undervolt from your previous kernel..it won't be here..
-2. Hotplug settings..you might have been playing around by now with the Hotplug well there are certain values there that can make your phone too finicky so you might just want to do some trial and error and at the same time some reading(below) about what are the parameters about..
-3. As mentioned by XDA-member lewonsky you might want to uncheck the SPC(Standalone power collapse) idle mode on the CPU Tab(2nd check box if not mistaken)..
+**A**: You might want to look into 3 things that might get you in trouble..<br>
+1. Unstable undervolting..you might have been trying too hard to achieve the same undervolt from your previous kernel..it won't be here..<br>
+2. Hotplug settings..you might have been playing around by now with the Hotplug well there are certain values there that can make your phone too finicky so you might just want to do some trial and error and at the same time some reading(below) about what are the parameters about..<br>
+3. As mentioned by XDA-member lewonsky you might want to uncheck the SPC(Standalone power collapse) idle mode on the CPU Tab(2nd check box if not mistaken)..<br>
 
 **Q**: OMG my phone settings do not stick with Synapse..??<br>
 **A**: On first launch of app do **READ and UNDERSTAND** the preface message...
