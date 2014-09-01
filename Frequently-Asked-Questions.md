@@ -8,7 +8,7 @@ Most asked Questions yet some are the most annoying and dumbest..
 **A**: You might want to look into 3 things that might get you in trouble..<br>
 1. Unstable undervolting..you might have been trying too hard to achieve the same undervolt from your previous kernel..it won't be here..<br>
 2. Hotplug settings..you might have been playing around by now with the Hotplug well there are certain values there that can make your phone too finicky so you might just want to do some trial and error and at the same time some reading(below) about what are the parameters about..<br>
-3. As mentioned by XDA-member lewonsky you might want to uncheck the SPC(Standalone power collapse) idle mode on the CPU Tab(2nd check box if not mistaken)..<br>
+3. As mentioned by XDA-member lewonsky you might want to uncheck the SPC(Standalone power collapse) idle mode on the CPU Tab(2nd check box if not mistaken)..not all chips are created equal..i can use this idle state w/o issues on my wife's phone..may be different for your case..<br>
 
 **Q**: OMG my phone settings do not stick with Synapse..??<br>
 **A**: On first launch of app do **READ and UNDERSTAND** the preface message...
