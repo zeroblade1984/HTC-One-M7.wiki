@@ -21,6 +21,7 @@ M7_VZW 4.4.2 package:[:package:](https://copy.com/Ol4R3g716Ieq)<br>
 M7_VZW 4.4.3 package:[:package:](https://copy.com/0mcwQ3O9J9Bt)<br>
 
 M7_SPR 4.4.2 package:[:package:](https://copy.com/0iZpKA3KNoS8)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/ivXMNgtgT88E)<br>
 
 ## 8-27-2014
 * Added wake gestures..
