@@ -3,16 +3,25 @@ Section for Downloads and Changelog
 All downloads from here are in a Universal Anykernel installer format, Means you have to be **S-OFF** to be able to use it(I would assume that majority of flashers are **S-OFF**).
 
 ## RESET kernel
-* **Mandatory** to install this first before trying out any of my builds.
+* **Mandatory** to install this first before trying out any of my builds. Grab the appropriate package for your device.
 
-Download link: [:package:](http://d-h.st/FOO)<br>
-Alternate Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LVVIWks5TnNweTQ)<br>
-
-* Reset Kernel for **4.4.3**:
-
-Download link: [:package:](https://docs.google.com/file/d/0B_3BNlXOVtO5LXFMN3NmMUNza3c)
+Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 9-1-2014
+* A few fixes..
+* Revised some UI for Synapse configuration..
+* Update LZO to upstream..
+* Added support to VZW and SPR builds..
+
+M7 International 4.4.2 package:[:package:](https://copy.com/qhJIJuSM84Zr)<br>
+M7 International 4.4.3 package:[:package:](https://copy.com/nl4T0TNSdv2n)<br>
+
+M7_VZW 4.4.2 package:[:package:](https://copy.com/Ol4R3g716Ieq)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/0mcwQ3O9J9Bt)<br>
+
+M7_SPR 4.4.2 package:[:package:](https://copy.com/0iZpKA3KNoS8)<br>
+
 ## 8-27-2014
 * Added wake gestures..
 * A few kernel patches..
