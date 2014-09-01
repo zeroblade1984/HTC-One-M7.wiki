@@ -4,7 +4,8 @@ Before proceeding please take some time reading the [disclaimer](https://github.
 ### Installation Compatibiity
 Kernel releases found here will be compatible to the following device/s:
 
-1. HTC One M7
+1. HTC One (M7U/UL)
+2. HTC One Verizon(VZW) and Sprint(SPR)
 
 I am not responsible for bricks or any damage to your unit if you flashed my kernel for other device/s other than the listed above.
 
