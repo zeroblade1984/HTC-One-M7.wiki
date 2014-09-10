@@ -10,7 +10,7 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 ***
 ## 9-10-2014
 * Few fixes(missing stuff)
-* Added **BLX**(Work-in-progress) port by @savoca..this is for those lazy people who leave their phones charging overnight.
+* Added **BLX**(Work-in-progress) port by @savoca..this is for those lazy people who leave their phones charging overnight. **Do read** the description of this feature on Synapse in order to work properly.
 * Added **Sound Control** from @faux123 
 * Refactored Voltage tuning as people might be confused on what values to set/use.
 * Remove deprecated stuff
