@@ -1,6 +1,9 @@
 # **FAQ** Section
 Most asked Questions yet some are the most annoying and dumbest..
 
+**Q**: I am using Synapse to dump logs where do I look for them..??<br>
+**A**: On your sdcard you would have seen a folder named "**Synapse**" then inside it there would be a folder for logs(very straight-forward)..
+
 **Q**: I am getting "no uci support" error when running Synapse..??<br>
 **A**: You failed to flash the reset kernel 1st..
 
