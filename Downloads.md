@@ -9,13 +9,13 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
 ## 9-10-2014
-* Few fixes
-* Added BLX(Work-in-progress) port by @savoca
-* Added Sound Control from @faux123 
-* Refactored Voltage tuning
+* Few fixes(missing stuff)
+* Added **BLX**(Work-in-progress) port by @savoca..this is for those lazy people who leave their phones charging overnight.
+* Added **Sound Control** from @faux123 
+* Refactored Voltage tuning as people might be confused on what values to set/use.
 * Remove deprecated stuff
 * Futex patches
-* Initial release for GPE
+* Initial release for **GPE**
 * From now on Development will focus on GPE and Sense 4.4.3 builds
 
 M7 International 4.4.3 package:[:package:](https://copy.com/pTFgfwTxpDwu)<br>
