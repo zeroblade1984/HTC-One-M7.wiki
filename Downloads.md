@@ -16,7 +16,7 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 * Remove deprecated stuff
 * Futex patches
 * Initial release for **GPE**, this build is just the same as the Sense 6 4.4.3 build just no CPU Overclocking(I find no reason to do so as GPE builds are way smoother at the same time it does not have power saving mode like Sense ROM's does, this defeats the purpose of it being a Vanilla and Best battery saving ROM)
-* Added Profiles support to Synapse and as well as dumping of logcats, dmesg, and last_kmsg to aid me in troubleshooting stuff when you guys fubar something up(no more excuses to not include any logs when having issues) logs can be found on your sdcard under the name of "Synapse"
+* Added Profiles support to Synapse and as well as the ability to dump logcats, dmesg, and last_kmsg to aid me in troubleshooting stuff when you guys fubar something up(no more excuses to not include any logs when having issues) logs can be found on your sdcard under the name of "Synapse"
 * From now on Development will focus on GPE and Sense 4.4.3 builds
 
 M7 International 4.4.3 package:[:package:](https://copy.com/pTFgfwTxpDwu)<br>
