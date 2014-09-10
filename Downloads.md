@@ -8,6 +8,21 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 9-10-2014
+* Few fixes
+* Added BLX(Work-in-progress) port by @savoca
+* Added Sound Control from @faux123 
+* Refactored Voltage tuning
+* Remove deprecated stuff
+* Futex patches
+* Initial release for GPE
+* From now on Development will focus on GPE and Sense 4.4.3 builds
+
+M7 International 4.4.3 package:[:package:](https://copy.com/pTFgfwTxpDwu)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/wGh3zEOud7UF)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/OihNQH07Z7uT)<br>
+M7 GPE package:[:package:](https://copy.com/ThkiauSAxhqc)<br>
+
 ## 9-1-2014
 * A few fixes..
 * Revised some UI for Synapse configuration..
