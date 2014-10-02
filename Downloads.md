@@ -8,6 +8,16 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 10-02-2014
+* Rebased to the Official 4.4.3 source from HTCDev
+* Cleaned up some codes
+* The same as usual
+
+M7 International 4.4.3 package:[:package:](https://copy.com/bXF30c6WHsb1IfXg)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/0FoTUrFGFnAnvVxr)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/lJrY7xI0faVaJBdz)<br>
+M7 GPE package:[:package:](https://copy.com/4oKlhdr0pPOwt7SC)<br>
+
 ## 9-10-2014
 * Few fixes(missing stuff)
 * Added **BLX**(Work-in-progress) port by @savoca..this is for those lazy people who leave their phones charging overnight. **Do read** the description of this feature on Synapse in order to work properly.
