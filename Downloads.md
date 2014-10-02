@@ -9,9 +9,10 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
 ## 10-02-2014
-* Rebased to the Official 4.4.3 source from HTCDev
-* Cleaned up some codes
-* The same as usual
+* Rebased to the Official 4.4.3 source from HTCDev..
+* Cleaned up some codes..
+* The same as usual..
+* This build focuses more on Battery life rather than performance..
 
 M7 International 4.4.3 package:[:package:](https://copy.com/bXF30c6WHsb1IfXg)<br>
 M7_VZW 4.4.3 package:[:package:](https://copy.com/0FoTUrFGFnAnvVxr)<br>
