@@ -14,10 +14,10 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 * The same as usual..
 * This build focuses more on Battery life rather than performance..
 
-M7 International 4.4.3 package:[:package:](https://copy.com/bXF30c6WHsb1IfXg)<br>
-M7_VZW 4.4.3 package:[:package:](https://copy.com/0FoTUrFGFnAnvVxr)<br>
-M7_SPR 4.4.3 package:[:package:](https://copy.com/lJrY7xI0faVaJBdz)<br>
-M7 GPE package:[:package:](https://copy.com/4oKlhdr0pPOwt7SC)<br>
+M7 International 4.4.3 package:[:package:](https://copy.com/iiAPnO7bZEokO7Jg)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/xrijcH2tZkHGNfvC)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/FRjXgkydjqJZuFnN)<br>
+M7 GPE package:[:package:](https://copy.com/asWIHFgNzoH1cofD)<br>
 
 ## 9-10-2014
 * Few fixes(missing stuff)
