@@ -9,6 +9,16 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
 ## 10-02-2014
+* Fixes to L2M interface..
+* Will now use mpdecision binary(for now) til i can check what is causing the weird stat issue..
+* It is **MANDATORY** to flash reset kernel first so that we can get back mpdecision functions running..
+
+M7 International 4.4.3 package:[:package:](https://copy.com/t47qCtKqjUVZOsle)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/aRiMvebQreRj6BOj)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/AmyVcHW1fesOmjCU)<br>
+M7 GPE package:[:package:](https://copy.com/ySDVtrFO7jD7zX3N)<br>
+
+## 10-02-2014
 * Rebased to the Official 4.4.3 source from HTCDev..
 * Cleaned up some codes..
 * The same as usual..
