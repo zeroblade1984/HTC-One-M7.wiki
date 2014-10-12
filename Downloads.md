@@ -14,13 +14,13 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 * Voltage control cleanup and a few minor adjustments to code
 * 2 builds with different flavors to choose from(HP and MPD)
 
-MPD Builds:
+**MPD Builds:**<br>
 M7 International 4.4.3 package:[:package:](https://copy.com/NcPVzqhAcmkEzwad)<br>
 M7_VZW 4.4.3 package:[:package:](https://copy.com/SwxBMcHrWQdNRARu)<br>
 M7_SPR 4.4.3 package:[:package:](https://copy.com/VM02wN2j1VXObY4e)<br>
 M7 GPE package:[:package:](https://copy.com/FACHcfkLAPYCPFRQ)<br>
 
-HP Builds:
+**HP Builds:**<br>
 M7 International 4.4.3 package:[:package:](https://copy.com/VyUTKyt2VByv2RxF)<br>
 M7_VZW 4.4.3 package:[:package:](https://copy.com/83mb3MXAjrtcBYZB)<br>
 M7_SPR 4.4.3 package:[:package:](https://copy.com/468x1y9PSQSgBJ1J)<br>
