@@ -15,13 +15,13 @@ The kernel is based on stock HTC Source which has a few modifications and additi
 ### Development Targets
 This started out as just a personal project that ended up with good results so why not share it..at the same time its a perfect moment to practice some development skills..I am not after the fame/recognition but instead I want people coming in and share the kind of _"user-experience"_ they have after using my work..keeping it simple is the name of my game and simple innovations will be implemented..no hardcore, fancy, broken stuff will be implemented..this is still a personal project so keeping things stable for daily use is the main goal..
 
-Having this said, Development will **NEVER** focus on the following principles:
-1. Things I do personally not need
-2. Things I do not like
-3. Things that are in any way dangerous
-4. Anything which is highly experimental
-5. F2FS - it is known to cause various issues and compatibility problems and is just compatible for AOSP Roms
-6. Anything that requires upstreaming of kernel parts to a higher kernel major version
+Having this said, Development will **NEVER** focus on the following principles:<br>
+1. Things I do personally not need<br>
+2. Things I do not like<br>
+3. Things that are in any way dangerous<br>
+4. Anything which is highly experimental<br>
+5. F2FS - it is known to cause various issues and compatibility problems and is just compatible for AOSP Roms<br>
+6. Anything that requires upstreaming of kernel parts to a higher kernel major version<br>
 
 So do not even ask for it if it falls into the listed categories. Everything else I am happy to check and decide.
 
