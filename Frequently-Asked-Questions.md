@@ -2,7 +2,7 @@
 Most asked Questions yet some are the most annoying and dumbest..
 
 **Q**: Hi. Thanks for the wonderful kernel release, now what app should I use to play with settings..??<br>
-**A**: Synapse by Andreilux which is available from the Google PlayStore..
+**A**: **[Synapse](https://play.google.com/store/apps/details?id=com.af.synapse)**by **Andreilux** which is available from the Google PlayStore..
 
 **Q**: I am using Synapse to dump logs where do I look for them..??<br>
 **A**: On your sdcard you would have seen a folder named "**Synapse**" then inside it there would be a folder for logs(very straight-forward)..
