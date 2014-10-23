@@ -1,6 +1,9 @@
 # **FAQ** Section
 Most asked Questions yet some are the most annoying and dumbest..
 
+**Q**: Hi. Thanks for the wonderful kernel release, now what app should I use to play with settings..??<br>
+**A**: Synapse by Andreilux which is available from the Google PlayStore..
+
 **Q**: I am using Synapse to dump logs where do I look for them..??<br>
 **A**: On your sdcard you would have seen a folder named "**Synapse**" then inside it there would be a folder for logs(very straight-forward)..
 
@@ -77,6 +80,13 @@ Most asked Questions yet some are the most annoying and dumbest..
 
 **Q**: Can you explain the Voltage control..??<br>
 **A**: I have implemented the same approach @Stratosk did on Mako, he basically grouped the frequency table into 2 categories Higher and Lower frequencies, this way we can allow lower clocks to be undervolted a bit more than the higher clocks which requires a tad of voltage to be stable(specially when Overclocked), also by default there is a voltage boost of 25mV which Qualcomm implemented to stabilize and prevent Cache errors which can lead to instability or other issues. Normally all you know/see is just the plain Voltage table, but in reality what we have under the hood is **final_voltage = voltage_from_acpu_table + 25mV** at quite some time the extra voltage boost is not shown clearly..voltage boost applies to Chips that are binned good/higher..the **SLOW** binned chips do not use voltage boost thus because they already use a higher voltage table compared to the higher binned chips.
+
+**Q**: I am having a hard time figuring what would be the best setting for my Phone, can you please help me with that..??<br>
+**A**: Well basically given all the information about the Hotplug from one of the topics above, I'd say there are different ways to play with it that will depend on how you utilize your phone. I'd say you scan some samples below that i have tested out myself based on different scenarios that I usually do with my Phone.<br>
+* **Sleek and quick response** - this is intended for users who always want the phone to be responsive and quick. this can be achieved with the ff. settings:<br>
+&nbsp;&nbsp;* **Number of CPU's boosted**
+
+
 
 ***
 For your guide on what settings do I use for Hotplug you can refer here:
