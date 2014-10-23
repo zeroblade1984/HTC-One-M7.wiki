@@ -61,7 +61,7 @@ Most asked Questions yet some are the most annoying and dumbest..
 
 **Q**: Now what the heck is Entropy??<br>
 **A**: Entropy is a pool of random numbers that applications have access as a part of its resources..it was noted By Google/Android Devs some time ago that Entropy pool starts to sink at quite some time after ICS was launched and up to date there are still debates about this..an innovation introduced in my kernel is an automated Entropy generator so that everything loads up smoothly, fast and off course the Entropy pool does not run empty..this does not have any side-effect or whatsoever as seeding is done automatically with kernel triggers(Credits to a great Mentor of mine)<br>
-![Entropy](http://i58.tinypic.com/raxpvq.png)
+&nbsp;&nbsp;&nbsp;![Entropy](http://i58.tinypic.com/raxpvq.png)
 
 **Q**: Why no extra CPU Governors??<br>
 **A**: Ondemand has been tweaked to suffice to all your needs..I will not put any other governors that are just derivatives from the existing ones..also I added back in Interactive(From Google) so you have quite a handful IMHO..Conservative was also overhauled to be a bit conscious with heavy loads albeit still being one of the best when it comes to being a powersaving Governor..
@@ -94,21 +94,6 @@ Most asked Questions yet some are the most annoying and dumbest..
 
 
 
-
-
-***
-For your guide on what settings do I use for Hotplug you can refer here:
-- Number of CPU's boosted: 1
-- Boost period before CPU(N) goes offline: 500 ms
-- Boost period for CPU(N): 1500-2000 ms
-- Sampling history size: 10
-- Sampling Update rate: 120 ms(for responsiveness for more savings set it higher)
-- Offline Load: 0%
-- Fast lane load: 100%(or above)
-- Maximum number of cores to Hotplug: 4(could be less if you want)
-- Minimum number of cores to Hotplug: 1(the least)
-- Suspend Frequency: set to lowest(no issues when playing audio, though you might be different so set this accordingly to your case)
-- I/O is busy: OFF<br>
 
 
 [back to home](https://github.com/zeroblade1984/HTC-One-M7/wiki)
