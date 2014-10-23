@@ -84,9 +84,14 @@ Most asked Questions yet some are the most annoying and dumbest..
 **Q**: I am having a hard time figuring what would be the best setting for my Phone, can you please help me with that..??<br>
 **A**: Well basically given all the information about the Hotplug from one of the topics above, I'd say there are different ways to play with it that will depend on how you utilize your phone. I'd say you scan some samples below that i have tested out myself based on different scenarios that I usually do with my Phone.<br>
 * **Sleek and quick response** - this is intended for users who always want the phone to be responsive and quick. this can be achieved with the ff. settings:(Actually the default settings should be best for this)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;**Number of CPU's boosted:** - 2 or more
-&nbsp;&nbsp;&nbsp;&nbsp;**Boost period before CPU(N) goes offline:** - 500ms or more(stays online longer)
-&nbsp;&nbsp;&nbsp;&nbsp;**Boost period for CPU(N):** - 2000ms or more(stays online longer)
+&nbsp;&nbsp;&nbsp;&nbsp;**Number of CPU's boosted:** - 2 or more<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Boost period before CPU(N) goes offline:** - 500ms or more(stays online longer)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Boost period for CPU(N):** - 2000ms or more(stays online longer)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Sampling Update rate:** - 10ms to 50ms<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Offline Load:** - 2% to 5%(takes a long time before shutting a core down)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Fastlane Load:** - 100% or less<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Input/Output is busy:** - ENABLED<br>
+
 
 
 
