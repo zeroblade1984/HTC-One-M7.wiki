@@ -84,7 +84,7 @@ Most asked Questions yet some are the most annoying and dumbest..
 **Q**: I am having a hard time figuring what would be the best setting for my Phone, can you please help me with that..??<br>
 **A**: Well basically given all the information about the Hotplug from one of the topics above, I'd say there are different ways to play with it that will depend on how you utilize your phone. I'd say you scan some samples below that i have tested out myself based on different scenarios that I usually do with my Phone.<br>
 * **Sleek and quick response** - this is intended for users who always want the phone to be responsive and quick. this can be achieved with the ff. settings:<br>
-&nbsp;&nbsp; * **Number of CPU's boosted**
+&nbsp;&nbsp;&nbsp;&nbsp;**Number of CPU's boosted**
 
 
 
