@@ -8,7 +8,7 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
-## 10-12-2014
+## 10-25-2014
 * Ondemand cleanup
 * NVIDIA Patches
 * Removed Faux Sound control(placebo)
