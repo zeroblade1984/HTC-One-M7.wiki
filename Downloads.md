@@ -10,6 +10,20 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 ***
 ## 10-12-2014
 * Ondemand cleanup
+* NVIDIA Patches
+* Removed Faux Sound control(placebo)
+* Removed BLX as it has been giving me weird battery read-out issues
+* Updated Toolchain 4.9.2(10-16-2014) and other components
+* Synapse refactored some stuff
+
+**HP Builds:**<br>
+M7 International 4.4.3 package:[:package:](https://copy.com/0RjBH6AdSZjKDF8e)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/Bhu3vgZazCLzbAS0)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/hJJ13DQldSTXZFn8)<br>
+M7 GPE package:[:package:](https://copy.com/gUaRCZsKHuAzD4jH)<br>
+
+## 10-12-2014
+* Ondemand cleanup
 * Introduction of Power efficient workqueues
 * Voltage control cleanup and a few minor adjustments to code
 * 2 builds with different flavors to choose from(HP and MPD)
