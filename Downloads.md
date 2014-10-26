@@ -16,6 +16,12 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 * Updated Toolchain 4.9.2(10-16-2014) and other components
 * Synapse refactored some stuff
 
+**MPD Builds:**<br>
+M7 International 4.4.3 package:[:package:](https://copy.com/0ss0ZhLv8b3IFEiD)<br>
+M7_VZW 4.4.3 package:[:package:](https://copy.com/2lgHZtGkPEIbrkAX)<br>
+M7_SPR 4.4.3 package:[:package:](https://copy.com/1DfXBuYyzmFcFEnL)<br>
+M7 GPE package:[:package:](https://copy.com/qP1X1PDSX6jMPU6v)<br>
+
 **HP Builds:**<br>
 M7 International 4.4.3 package:[:package:](https://copy.com/0RjBH6AdSZjKDF8e)<br>
 M7_VZW 4.4.3 package:[:package:](https://copy.com/Bhu3vgZazCLzbAS0)<br>
