@@ -8,6 +8,17 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 11-18-2014
+* Ondemand serializations and fixups
+* Revert of the NVIDIA patches
+* Added 128mhz GPU frequency step
+* Added 48khz playback to driver
+* MSM Watchdog cleanup
+* A few fixes to Synapse UI
+
+**NPR(HP) Builds:** [:package:](https://copy.com/xrNTTMqhPQluBoA8)<br>
+**WPR(MPD) Builds:** [:package:](https://copy.com/HyE8CuPugx1aWqTt)<br>
+
 ## 10-25-2014
 * Ondemand cleanup
 * NVIDIA Patches
