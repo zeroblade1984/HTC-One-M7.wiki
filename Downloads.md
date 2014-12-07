@@ -9,7 +9,7 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
 ## 12-07-2014
-* Initial Lollipop support
+* Initial Lollipop support(source is under lollipop-5 branch)
 * Same feature set from my Kitkat kernels
 
 **NPR(HP) Builds:** [:package:](https://copy.com/xrNTTMqhPQluBoA8)<br>
