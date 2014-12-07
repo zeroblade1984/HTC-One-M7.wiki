@@ -8,6 +8,13 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 12-07-2014
+* Initial Lollipop support
+* Same feature set from my Kitkat kernels
+
+**NPR(HP) Builds:** [:package:](https://copy.com/xrNTTMqhPQluBoA8)<br>
+**WPR(MPD) Builds:** [:package:](https://copy.com/HyE8CuPugx1aWqTt)<br>
+
 ## 11-18-2014
 * Ondemand serializations and fixups
 * Revert of the NVIDIA patches
