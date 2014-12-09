@@ -9,6 +9,13 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
 ## 12-09-2014
+* **Lollipop GPE**
+* Reverted K-Exec patch set..
+* Added M7 lollipop kernel configuration..
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
+## 12-09-2014
 * **Sense 4.4.3/4.4.4**
 * Updates to Ondemand..
 * Grabbed a few patches from the lollipop source drop..
