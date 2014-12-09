@@ -9,7 +9,7 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
 ## 12-09-2014
-* **Lollipop GPE**
+* **Lollipop GPE**(check under lollipop-5 branch)
 * Reverted K-Exec patch set..
 * Added M7 lollipop kernel configuration..
 
