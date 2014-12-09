@@ -8,6 +8,15 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 12-09-2014
+* **Sense 4.4.3/4.4.4**
+* Updates to Ondemand..
+* Grabbed a few patches from the lollipop source drop..
+* Reverted K-Exec patch as this might be causing the random reboot issues for my kernel..
+* New downloads location(Basketbuild)
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 12-07-2014
 * Initial Lollipop support(source is under lollipop-5 branch)
 * Same feature set from my Kitkat kernels
