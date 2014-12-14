@@ -8,6 +8,13 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 12-15-2014
+* **Lollipop GPE and Sense 4.4.3 releases** (check proper branch for commits)
+* Patched to 3.4.105 upstream Linux from kernel.org
+* Compilation fixes/Bug fixes
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 12-09-2014
 * **Lollipop GPE**(check under lollipop-5 branch)
 * Reverted K-Exec patch set..
