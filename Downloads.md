@@ -16,6 +16,7 @@ Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 * Patch up Conservative from AOSP upstream and some pre-defined values from @myfluxi
 * Limit error message output from ext4 FS drivers
 * Fixed some bubu's on Synapse
+* Lollipop: Applied Gruesomewolf's fix for button backlight..
 
 Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
 
