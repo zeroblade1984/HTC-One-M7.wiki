@@ -8,6 +8,17 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
 
 ***
+## 12-25-2014
+* **Lollipop GPE and Sense 4.4.3 releases** (check proper branch for commits)
+* Reverted patches from 3.4.105 down to 3.4.11 (Someone needly bads attention)
+* Ondemand fixes
+* Wifi driver patches from Broadcom(via CAF repository)
+* Patch up Conservative from AOSP upstream and some pre-defined values from @myfluxi
+* Limit error message output from ext4 FS drivers
+* Fixed some bubu's on Synapse
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 12-15-2014
 * **Lollipop GPE and Sense 4.4.3 releases** (check proper branch for commits)
 * Patched to 3.4.105 upstream Linux from kernel.org
