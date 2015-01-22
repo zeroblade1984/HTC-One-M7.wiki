@@ -2,12 +2,14 @@
 Section for Downloads and Changelog
 All downloads from here are in a Universal Anykernel installer format, Means you have to be **S-OFF** to be able to use it(I would assume that majority of flashers are **S-OFF**).
 
-## RESET kernel
-* **Mandatory** to install this first before trying out any of my builds. Grab the appropriate package for your device.
-
-Download Folder link: [:package:](https://copy.com/3kHW3Yk2BcLC)
-
 ***
+## 01-22-2015
+* Proper device config for LP-Sense
+* fixed Installer issues
+* Hotplug builds will have "Hotplug always enabled"
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 01-16-2015
 * New Year = New Installer format
 * Added 1.9Ghz OC for PVS0
