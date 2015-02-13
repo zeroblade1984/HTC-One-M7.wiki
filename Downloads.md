@@ -3,6 +3,12 @@ Section for Downloads and Changelog
 All downloads from here are in a Universal Anykernel installer format, Means you have to be **S-OFF** to be able to use it(I would assume that majority of flashers are **S-OFF**).
 
 ***
+## 02-13-2015
+* Testing GPU throttling
+* ARM AES Crypto support
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 01-22-2015
 * Proper device config for LP-Sense
 * fixed Installer issues
