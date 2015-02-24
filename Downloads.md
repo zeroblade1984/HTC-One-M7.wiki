@@ -3,6 +3,12 @@ Section for Downloads and Changelog
 All downloads from here are in a Universal Anykernel installer format, Means you have to be **S-OFF** to be able to use it(I would assume that majority of flashers are **S-OFF**).
 
 ***
+## 02-24-2015
+* Configuration updates
+* Some reverts to GPU driver
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 02-20-2015
 * Configuration updates
 * Make Hotplug start earlier
