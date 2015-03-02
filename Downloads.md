@@ -3,6 +3,11 @@ Section for Downloads and Changelog
 All downloads from here are in a Universal Anykernel installer format, Means you have to be **S-OFF** to be able to use it(I would assume that majority of flashers are **S-OFF**).
 
 ***
+## 03-02-2015
+* HTC One Developer Edition source updates
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+
 ## 02-24-2015
 * Configuration updates
 * Some reverts to GPU driver
