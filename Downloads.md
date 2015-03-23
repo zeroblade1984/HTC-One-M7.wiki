@@ -9,7 +9,7 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 * Updates to WIFI Driver to further enhance the DTIM tweak
 * Quiet Binder
 
-Grab both builds**(NPR and WPR)** here: [:package:](https://s.basketbuild.com/devs/kairi_zeroblade/M7)<br>
+Grab both builds**(NPR and WPR)** here: [:package:](http://sourceforge.net/projects/xceedxcelerate/files/)<br>
 
 ## 03-02-2015
 * HTC One Developer Edition source updates
