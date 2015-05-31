@@ -3,6 +3,13 @@ Section for Downloads and Changelog
 All downloads from here are in a Universal Anykernel installer format, Means you have to be **S-OFF** to be able to use it(I would assume that majority of flashers are **S-OFF**).
 
 ***
+## 06-01-2015
+* Cherry picked updates from HTC GPE 5.1 source dump
+* New GCC5.1.1 Toolchain footprint
+* Config dump from Sense and GPE
+
+Grab both builds**(NPR and WPR)** here: [:package:](http://sourceforge.net/projects/xceedxcelerate/files/)<br>
+
 ## 03-23-2015
 * Minor updates to Ondemand
 * Add new CPU frequency relation by @stratosk
