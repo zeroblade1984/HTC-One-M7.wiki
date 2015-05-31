@@ -4,8 +4,9 @@ All downloads from here are in a Universal Anykernel installer format, Means you
 
 ***
 ## 06-01-2015
+* GCC5 support
 * Cherry picked updates from HTC GPE 5.1 source dump
-* New GCC5.1.1 Toolchain footprint
+* Built using new GCC5.1.1 Toolchain footprint
 * Config dump from Sense and GPE
 
 Grab both builds**(NPR and WPR)** here: [:package:](http://sourceforge.net/projects/xceedxcelerate/files/)<br>
